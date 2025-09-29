@@ -1,0 +1,21 @@
+INVOICE
+
+Invoice #: CNSLT-734
+Date: September 13, 2025
+
+Bill To:
+Future Enterprises
+1 Future Way
+Metropolis, MP 99887
+
+Services Rendered: Strategic Business Consulting (August 2025)
+
+Details:
+
+Hours: 40
+
+Hourly Rate: $250.00
+
+TOTAL AMOUNT DUE: $10,000.00
+
+Please remit payment within 30 days.

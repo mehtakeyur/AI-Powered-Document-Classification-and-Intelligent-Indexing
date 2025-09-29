@@ -1,0 +1,25 @@
+Job Description: Senior Software Engineer
+
+Department: Technology
+Reports to: Head of Engineering
+
+Position Summary:
+We are seeking an experienced Senior Software Engineer to join our dynamic team. The ideal candidate will be responsible for designing, developing, and maintaining high-quality software solutions.
+
+Key Responsibilities:
+
+Write clean, scalable, and efficient code.
+
+Collaborate with cross-functional teams to define and ship new features.
+
+Participate in code reviews to maintain code quality.
+
+Qualifications:
+
+5+ years of software development experience.
+
+Proficiency in Python and Django.
+
+Strong understanding of system design and architecture.
+
+Benefits include health insurance, 401(k) matching, and generous paid time off. The Human Resources department will provide more details during the interview process.
