@@ -1,0 +1,24 @@
+INVOICE
+
+Invoice #: WD-2025-088
+Date: September 13, 2025
+
+Bill To:
+Creative Solutions Ltd.
+456 Design Plaza
+Artville, AV 11223
+
+Description of Services:
+
+Website Redesign (Phase 1): $8,000.00
+
+Custom E-commerce Module Development: $12,500.00
+
+Content Management System (CMS) Integration: $4,500.00
+
+Subtotal: $25,000.00
+Tax (10%): $2,500.00
+
+TOTAL DUE: $27,500.00
+
+Payment due upon receipt.

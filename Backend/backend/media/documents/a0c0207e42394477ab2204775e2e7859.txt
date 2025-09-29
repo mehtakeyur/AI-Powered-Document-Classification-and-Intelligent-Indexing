@@ -1,0 +1,27 @@
+INVOICE
+
+Invoice #: 123-456
+Date: September 13, 2025
+
+Bill To:
+Global Tech Inc.
+123 Innovation Drive
+Tech City, TC 54321
+
+Ship To:
+Global Tech Inc.
+Receiving Department
+456 Distribution Way
+Metro Industrial Park, MP 67890
+
+| Qty | Description | Unit Price | Amount |
+| 10 | Model X-100 Network Switch | $550.00 | $5,500.00 | | 5 | 10ft Ethernet Cable | $10.00 | $50.00 | | 1 | Professional Installation Service | $450.00 | $450.00 |
+Subtotal: $6,000.00
+Tax (8%): $480.00
+
+TOTAL AMOUNT DUE: $6,480.00
+
+Payment Terms: Net 30 Days.
+Please make all checks payable to: Solutions Corp.
+
+Thank you for your business!

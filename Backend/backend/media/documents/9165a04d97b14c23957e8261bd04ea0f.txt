@@ -1,0 +1,18 @@
+Managed Services Agreement
+
+This Agreement is made and entered into as of September 13, 2025, by and between:
+
+Party A: Client Corp, located at 789 Business Ave.
+Party B: Solutions LLC, located at 456 Service St.
+
+Scope of Services:
+Party B shall provide IT support services to Party A, including network monitoring, security updates, and helpdesk support.
+
+Payment Terms:
+Party A shall pay Party B a monthly fee of $5,000. Payment is due within 15 days of receipt of invoice.
+
+Confidentiality:
+Both parties agree to maintain the confidentiality of all proprietary information disclosed during the term of this agreement.
+
+Termination:
+This agreement may be terminated by either party with 30 days written notice.

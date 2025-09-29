@@ -1,0 +1,20 @@
+INFO 2025-09-13 22:13:33,634 services 19384 5896 Processing document: Contract - Service Agreement.txt
+INFO 2025-09-13 22:13:33,655 services 19384 5896 Extracted 730 characters from 'Contract - Service Agreement.txt'
+INFO 2025-09-13 22:13:33,668 services 19384 5896 Keyword-based classification: contracts (0.90)
+INFO 2025-09-13 22:13:33,682 services 19384 5896 Document 'Contract - Service Agreement.txt' classified as 'contracts' with 0.90 confidence
+INFO 2025-09-13 22:13:44,253 services 19384 17908 Processing document: example1.txt
+INFO 2025-09-13 22:13:44,285 services 19384 17908 Extracted 7074 characters from 'example1.txt'
+INFO 2025-09-13 22:13:44,305 services 19384 17908 Keyword-based classification: contracts (0.90)
+INFO 2025-09-13 22:13:44,318 services 19384 17908 Document 'example1.txt' classified as 'contracts' with 0.90 confidence
+INFO 2025-09-13 22:13:51,646 services 19384 25844 Processing document: Finance - Investment Proposal.txt
+INFO 2025-09-13 22:13:51,667 services 19384 25844 Extracted 628 characters from 'Finance - Investment Proposal.txt'
+INFO 2025-09-13 22:13:51,683 services 19384 25844 Keyword-based classification: finance (0.55)
+INFO 2025-09-13 22:13:51,700 services 19384 25844 Document 'Finance - Investment Proposal.txt' classified as 'finance' with 0.55 confidence
+INFO 2025-09-13 22:13:59,685 services 19384 27180 Processing document: x.txt
+INFO 2025-09-13 22:13:59,687 services 19384 27180 Extracted 561 characters from 'x.txt'
+INFO 2025-09-13 22:13:59,699 services 19384 27180 Keyword-based classification: finance (0.73)
+INFO 2025-09-13 22:13:59,711 services 19384 27180 Document 'x.txt' classified as 'finance' with 0.73 confidence
+INFO 2025-09-13 22:15:14,193 services 19384 27248 Processing document: Invoice - Web Development.txt
+INFO 2025-09-13 22:15:14,227 services 19384 27248 Extracted 413 characters from 'Invoice - Web Development.txt'
+INFO 2025-09-13 22:15:14,249 services 19384 27248 Keyword-based classification: invoices (0.90)
+INFO 2025-09-13 22:15:14,266 services 19384 27248 Document 'Invoice - Web Development.txt' classified as 'invoices' with 0.90 confidence
